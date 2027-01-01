@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-Clacks-Overhead" content="GNU Terry Pratchett">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | jockles.com</title>
+  <!-- This page is served at any depth, so every link on it starts from the site root. -->
+  <base href="/">
+  <script>
+    // Only needed while the site is at USERNAME.github.io/REPO-NAME/.
+    // Delete this script once the custom domain is on.
+    if (location.hostname.endsWith('.github.io')) {
+      document.querySelector('base').href = '/' + location.pathname.split('/')[1] + '/';
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+<header>
+  <h1><a href="index.html">jockles.com</a></h1>
+  <p>All the Fannish things I do.</p>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="blog/index.html">Blog</a></li>
+    <li><a href="links.html">Links</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>404: This is not the webbed-site you are looking for.</h2>
+  <p>That page doesn't exist or hasn't been built yet.</p>
+  <p><a href="index.html">Go back to the home page</a></p>
+</main>
+<footer>
+  Made by hand in HTML &amp; CSS. No trackers, no cookies, no ads.
+</footer>
+</body>
+</html>
