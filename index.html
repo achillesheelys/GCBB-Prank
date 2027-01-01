@@ -22,4 +22,13 @@ src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&mute=1">
 </iframe>
 <p style="background-image: url('frog_smile.jfif');">
   Made by hand in HTML &amp; CSS. No trackers, no cookies, no ads.
+<button id="enter">Click to enter ♫</button>
+<div id="player"></div>
 
+<script>
+document.getElementById('enter').addEventListener('click', function () {
+  document.getElementById('player').innerHTML =
+    '<iframe width="560" height="315" src="https://www.youtube.com/embed/E4WlUXrJgy4?si=eaoIwTaDL2elvPRM&autoplay=1&loop=1&playlist=E4WlUXrJgy4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+  this.remove();
+});
+</script>
