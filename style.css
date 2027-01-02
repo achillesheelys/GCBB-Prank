@@ -34,6 +34,8 @@
     --box-edge: #5a5a5a;
     --box-fill: #222222;
     --rule: #383838;
+    --background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJjr_Yd3mnUzTVUsLKhTSXy-zo7Ho9sASHuLyYR3PtR9obyD4THkAwXPKx&s=10")
+
   }
 }
 :root[data-theme="dark"] {
@@ -49,6 +51,7 @@
   --box-edge: #5a5a5a;
   --box-fill: #222222;
   --rule: #383838;
+--background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJjr_Yd3mnUzTVUsLKhTSXy-zo7Ho9sASHuLyYR3PtR9obyD4THkAwXPKx&s=10")
 }
 
 body {
