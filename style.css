@@ -55,7 +55,7 @@ body {
   margin: 0;
   background: var(--page);
   color: var(--ink);
-  font-family: "Lucida Grande", "Lucida Sans Unicode", Verdana, Helvetica, sans-serif;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
   font-size: 15px;
   line-height: 1.5;
   display: flex;
